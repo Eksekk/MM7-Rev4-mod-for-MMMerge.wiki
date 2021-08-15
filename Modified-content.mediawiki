@@ -1,0 +1,86 @@
+== Maps ==
+=== Emerald Island ===
+* strong equips
+* dragonflies attack after return (event, npc text)
+* new npcs
+* goblins instead of dragonflies
+* dragonflies spawn point near dotg pedestal
+* Shuffled chests (just copy from modded version)
+* new npcs:
+** Master sword teacher (Tugor Slicer)
+** Blayze
+** Zedd True Shot
+** Tobren Rainshield
+** todo: complete
+* scroll of Wonka quest
+* fire resistance well gives 5 skillpoints and some endurance the first time, also fire res works on entire party
+* luck well transports to Sir BunGleau's Panoply if have quest
+* three horseshoes near start
+
+==== Abandoned Temple ====
+* merchant tea
+* thieves instead of ?
+* Adventurers dropping new items (blaster) and angry from the beginning?
+* No floor tile, staff instead
+
+==== Dragon Cave ====
+* entry forbidden unless wearing Ring of Unwarding
+* three dragons
+* they drop watcher's ring of elemental fire
+
+=== Barrow Downs ===
+* strong spiders instead of gogs
+* geppetto's thermos
+* saints of selinas scroll
+
+=== Harmondale ===
+* saints of selinas scroll
+
+==== Castle Harmondale ====
+* teleporter torches
+* stamina tea
+* new spawnpoints (upper)
+* Thieves instead of rats (?)
+
+==== White Cliff Caverns ====
+* rename (?)
+* unenterable unless having master earth magic quest
+* earth elementals, trolls (?)
+
+=== Tularean Forest
+* trees friendly from start
+
+==== Clanker's Laboratory ====
+* rename to The Coding Fortress
+* BDJ, Promotion Brazier
+
+==== Tularean Caves ====
+* rename to The Gauntlet
+* rules of the Gauntlet in chest
+* scripts
+
+=== Erathia ===
+==== The Erathian sewers ====
+* disarm trap expert only learnable here
+
+==== The Hidden Tomb ====
+* Rename to the Kennel
+* new monsters (?)
+* Quest from Queen Catherine
+
+== Quests ==
+* modified main questline
+* scroll of wonka quest
+* paladin promotion quest
+* master water magic quest
+* master fire magic quest
+* master earth magic quest
+
+== Files ==
+* mapstats.txt
+* quests.txt
+* monsters.txt
+
+== Other ==
+* new item icons
+* expert disarm trap learnable only in Erathian Sewers
