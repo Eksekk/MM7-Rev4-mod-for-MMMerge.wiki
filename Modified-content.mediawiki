@@ -20,11 +20,12 @@
 ==== Abandoned Temple ====
 * merchant tea
 * thieves instead of ?
-* Adventurers dropping new items (blaster) and angry from the beginning?
+* Adventurers dropping new items (blaster) (and angry from the beginning?)
 * No floor tile, staff instead
+* chests
 
 ==== Dragon Cave ====
-* entry forbidden unless wearing Ring of Unwarding
+* entry forbidden unless having Ring of Unwarding
 * three dragons
 * they drop watcher's ring of elemental fire
 
@@ -35,20 +36,29 @@
 
 === Harmondale ===
 * saints of selinas scroll
+* strong equips (bow of carnage and amulet of plenty near Land of the Giants shrine)
+* harmondale teleportal hub
+* npc when first arriving in harmondale about Festival of the Five Moons
+* Judge topic "I lost it" should not give items and have custom message
+* Davrik's Signet quest giver moved to Erathia and rewards also another "Home key"
 
 ==== Castle Harmondale ====
 * teleporter torches
 * stamina tea
 * new spawnpoints (upper)
 * Thieves instead of rats (?)
+* Chests (blue dragon's cabinet, other changes)
 
 ==== White Cliff Caverns ====
 * rename (?)
 * unenterable unless having master earth magic quest
 * earth elementals, trolls (?)
 
-=== Tularean Forest
+=== Tularean Forest ===
+* saints of selinas scroll
 * trees friendly from start
+* strong equips (sword of darkness near magic teachers)
+* Darron Temper as NPC on map
 
 ==== Clanker's Laboratory ====
 * rename to The Coding Fortress
@@ -60,6 +70,13 @@
 * scripts
 
 === Erathia ===
+* saints of selinas scroll
+* some random horseshoes on map (one when entering east, other near magic guilds)
+* Tularean Forest and Harmondale teleport pedestals
+* Tony Tunes should sell town portal passes
+* fix small bug in town portal code: take item only after transporting party, so you will still have town portal pass after loading autosave
+* Brianna's Brandy (identify item tea)
+
 ==== The Erathian sewers ====
 * disarm trap expert only learnable here
 
@@ -68,19 +85,122 @@
 * new monsters (?)
 * Quest from Queen Catherine
 
+=== Bracada Desert ===
+* Bartholomew Hume as NPC on map
+* Home portal
+
+==== Red Dwarf Mines ====
+* Learning tea
+* Chests (horseshoes, crossbow of carnage)
+
+=== Deyja ===
+* strong items (black potions near left side harpy cliffs)
+* Home portal
+* chests (one of golem legs moved to Evenmorn Island)
+
+=== Avlee ===
+* Watcher's Ring of Elemental Water
+* Home portal
+* chests
+
+=== Tatalia ===
+* Home portal
+* saints of selinas scroll
+
+==== Wromthrax's Cave ====
+* Unenterable normally, changed to BunGleau's Panoply
+* BunGleau's items lying around
+
+=== Barrow Downs ===
+* saints of selinas scroll
+
+==== Barrow IV ====
+* scroll of wonka in chest
+
+==== All barrows ====
+* some changes in events (different entry locations)
+
+==== Stone City ====
+* Chests (gemstones)
+* Perception tea
+* Quest which rewards rings +200 to hp
+
+=== Evenmorn Island ===
+* Modified behavior of druid circle
+* Home portal
+* Chest with evenmorn key
+* insta-respawn
+
+==== Church of the Moon ====
+* Chests (golem leg moved there)
+
+=== The Strange Temple ===
+* events
+* items
+* monsters
+* quests (archmage promotion & main)
+
 == Quests ==
 * modified main questline
-* scroll of wonka quest
-* paladin promotion quest
-* master water magic quest
-* master fire magic quest
-* master earth magic quest
+* scroll of wonka
+* paladin promotion
+* master water magic
+* master fire magic
+* master earth magic
+* The Gauntlet questline/textline
+* Harmondale BDJ existence proof quest
+* courier quests
+* promotions not available until completing courier quests
+* archmage promotion
+* Quest in Barrow Downs which rewards +200 hp rings
+* no trumpet quest
 
 == Files ==
+Files marked with (?) I'm not sure if will be different, if they will, I will process them.
 * mapstats.txt
 * quests.txt
 * monsters.txt
+* 2DEvents.txt
+* autonote.txt
+* history.txt (?)
+* hostile.txt (?)
+* items.txt (?)
+* npcdata.txt
+* npcdist.txt
+* npcgreet.txt
+* npcgroup.txt (?)
+* npcnews.txt
+* npcprof.txt (?)
+* npctext.txt
+* npctopic.txt
+* placemon.txt
+* potion.txt (?)
+* potnotes.txt (?)
+* rnditems.txt (?)
+* scroll.txt
+* skilldes.txt (?)
+* spcitems.txt (?)
+* stats.txt (?)
+* stditems.txt
+* trans.txt
 
 == Other ==
 * new item icons
 * expert disarm trap learnable only in Erathian Sewers
+* town portal not working until completing archmage promotion
+
+== Changes to consider ==
+* buff magic, as weapons got buffed
+* add option to turn off meditation mana regen
+* make whole game harder, especially money-wise
+* Give normal respawn rate to Evenmorn Island, insta-respawn is very annoying and abuse-prone
+* change dual class system to work with MM6/MM8 classes
+* master level magic guilds to sell all spells
+* restore trumpet quest
+
+== Workflow ==
+# Play through original MM7 Rev4 mod fully, making frequent saves in new slots and making notes of changes from vanilla
+# update all files except maps and scripts
+# put in updated scripts (lua files), changing map names and possibly some more things
+# update maps by guidelines posted above
+# Play through the mod, making frequent saves as well and fixing all spotted bugs/deviations from Rev4 mod
