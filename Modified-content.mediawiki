@@ -34,6 +34,20 @@
 * geppetto's thermos
 * saints of selinas scroll
 
+==== Barrow II ====
+* chests
+
+==== Barrow IV ====
+* scroll of wonka in chest
+
+==== All barrows ====
+* some changes in events (different entry locations)
+
+==== Stone City ====
+* Chests (gemstones)
+* Perception tea
+* Quest which rewards rings +200 to hp
+
 === Harmondale ===
 * saints of selinas scroll
 * strong equips (bow of carnage and amulet of plenty near Land of the Giants shrine)
@@ -111,20 +125,6 @@
 * Unenterable normally, changed to BunGleau's Panoply
 * BunGleau's items lying around
 
-=== Barrow Downs ===
-* saints of selinas scroll
-
-==== Barrow IV ====
-* scroll of wonka in chest
-
-==== All barrows ====
-* some changes in events (different entry locations)
-
-==== Stone City ====
-* Chests (gemstones)
-* Perception tea
-* Quest which rewards rings +200 to hp
-
 === Evenmorn Island ===
 * Modified behavior of druid circle
 * Home portal
@@ -188,6 +188,8 @@ Files marked with (?) I'm not sure if will be different, if they will, I will pr
 * new item icons
 * expert disarm trap learnable only in Erathian Sewers
 * town portal not working until completing archmage promotion
+* barrels give +5 to stat instead of +2
+* MM6/MM8 weapons should have buffed damage as well
 
 == Changes to consider ==
 * buff magic, as weapons got buffed
@@ -197,6 +199,7 @@ Files marked with (?) I'm not sure if will be different, if they will, I will pr
 * change dual class system to work with MM6/MM8 classes
 * master level magic guilds to sell all spells
 * restore trumpet quest
+* increase rewards you get from stat breakpoints
 
 == Workflow ==
 # Play through original MM7 Rev4 mod fully, making frequent saves in new slots and making notes of changes from vanilla
