@@ -111,6 +111,7 @@
 * strong items (black potions near left side harpy cliffs)
 * Home portal
 * chests (one of golem legs moved to Evenmorn Island)
+* map giver (NPC)
 
 === Avlee ===
 * Watcher's Ring of Elemental Water
