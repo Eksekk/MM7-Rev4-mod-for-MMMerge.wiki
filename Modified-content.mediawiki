@@ -1,28 +1,34 @@
 == Maps ==
 === Emerald Island ===
-* strong equips
+* strong equips (sword, potion, 2 bows, mace, gold, leather armor)
 * dragonflies attack after return (event, npc text)
-* new npcs
 * goblins instead of dragonflies
 * dragonflies spawn point near dotg pedestal
-* Shuffled chests (just copy from modded version)
+* shuffled chests (just copy from modded version)
 * new npcs:
 ** Master sword teacher (Tugor Slicer)
 ** Blayze
+** Daedalus Falk
 ** Zedd True Shot
 ** Tobren Rainshield
+** Mia lucille text topics
+** James Weathers
+** Jack Tellmar
+** Donna Wyrith text topics
 ** todo: complete
 * scroll of Wonka quest
 * fire resistance well gives 5 skillpoints and some endurance the first time, also fire res works on entire party
 * luck well transports to Sir BunGleau's Panoply if have quest
 * three horseshoes near start
+* no malwick (?)
 
-==== Abandoned Temple ====
+==== Temple of the Moon ====
 * merchant tea
 * thieves instead of ?
-* Adventurers dropping new items (blaster) (and angry from the beginning?)
+* Adventurers dropping new items (blaster, contestant's shield) (and angry from the beginning - only green ones)
 * No floor tile, staff instead
 * chests
+* modified spawnpoints
 
 ==== Dragon Cave ====
 * entry forbidden unless having Ring of Unwarding
@@ -33,15 +39,21 @@
 * strong spiders instead of gogs
 * geppetto's thermos
 * saints of selinas scroll
+* strong equips (boots of armor class near entry from harmondale), 1200 gold?
+
+==== Haunted Mansion ====
+* Possibly chests?
 
 ==== Barrow II ====
 * chests
 
 ==== Barrow IV ====
 * scroll of wonka in chest
+* spawnpoints?
 
 ==== All barrows ====
 * some changes in events (different entry locations)
+* check maps for spawns
 
 ==== Stone City ====
 * Chests (gemstones)
@@ -52,9 +64,14 @@
 * saints of selinas scroll
 * strong equips (bow of carnage and amulet of plenty near Land of the Giants shrine)
 * harmondale teleportal hub
-* npc when first arriving in harmondale about Festival of the Five Moons
+* npc when first arriving in harmondale about Festival of the Five Moons (Wren Wilder)
 * Judge topic "I lost it" should not give items and have custom message
 * Davrik's Signet quest giver moved to Erathia and rewards also another "Home key"
+* Gatekeeper Woes! text topic in cathedral
+* chests
+* Illene Farswell Harmondale Teleportal Hub text topic
+* Lenord Skinner moved to Bill Lasker
+* random horseshoes near goblin fort
 
 ==== Castle Harmondale ====
 * teleporter torches
@@ -62,6 +79,7 @@
 * new spawnpoints (upper)
 * Thieves instead of rats (?)
 * Chests (blue dragon's cabinet, other changes)
+* elemental totem
 
 ==== White Cliff Caverns ====
 * rename (?)
@@ -118,9 +136,14 @@
 * Home portal
 * chests
 
+==== Titan's Stronghold ====
+* totems, torches
+
 === Tatalia ===
 * Home portal
 * saints of selinas scroll
+* Crossbowmen near trolls hostile
+* chests?
 
 ==== Wromthrax's Cave ====
 * Unenterable normally, changed to BunGleau's Panoply
@@ -157,7 +180,7 @@
 * no trumpet quest
 
 == Files ==
-Files marked with (?) I'm not sure if will be different, if they will, I will process them.
+Files marked with (?) I'm not sure if they will be different, if they will, I will process them.
 * mapstats.txt
 * quests.txt
 * monsters.txt
@@ -186,11 +209,13 @@ Files marked with (?) I'm not sure if will be different, if they will, I will pr
 * trans.txt
 
 == Other ==
-* new item icons
+* new item icons (possible some conflicts with paperdolls, or for example caravaneer's crossbow which was taken from MM8 will be duplicated)
 * expert disarm trap learnable only in Erathian Sewers
 * town portal not working until completing archmage promotion
 * barrels give +5 to stat instead of +2
 * MM6/MM8 weapons should have buffed damage as well
+* no fire expert
+* make grognard's cutlass unsellable so player doesn't fuck themselves up
 
 == Changes to consider ==
 * buff magic, as weapons got buffed
@@ -201,6 +226,7 @@ Files marked with (?) I'm not sure if will be different, if they will, I will pr
 * master level magic guilds to sell all spells
 * restore trumpet quest
 * increase rewards you get from stat breakpoints
+* consider adding fire expert after completing scroll of wonka quest
 
 == Workflow ==
 # Play through original MM7 Rev4 mod fully, making frequent saves in new slots and making notes of changes from vanilla
