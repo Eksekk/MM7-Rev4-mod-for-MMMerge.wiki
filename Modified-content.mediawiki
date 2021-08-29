@@ -164,6 +164,13 @@
 * monsters
 * quests (archmage promotion & main)
 
+=== Evenmorn Island ===
+* instant respawn
+* lady kathryn
+
+==== Church of the Moon ====
+* chests?
+
 == Quests ==
 * modified main questline
 * scroll of wonka
@@ -227,6 +234,9 @@ Files marked with (?) I'm not sure if they will be different, if they will, I wi
 * restore trumpet quest
 * increase rewards you get from stat breakpoints
 * consider adding fire expert after completing scroll of wonka quest
+* fix bracada teleporters
+* modernize harmondale teleportal hub (give proper destination selection)
+* add some warlocks to tunnels to eofol, as only physical damage inducing mobs is boring
 
 == Workflow ==
 # Play through original MM7 Rev4 mod fully, making frequent saves in new slots and making notes of changes from vanilla
