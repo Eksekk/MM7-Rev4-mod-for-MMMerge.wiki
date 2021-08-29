@@ -195,7 +195,7 @@ Files marked with (?) I'm not sure if they will be different, if they will, I wi
 * autonote.txt
 * history.txt (?)
 * hostile.txt (?)
-* items.txt (?)
+* <del>items.txt</del>
 * npcdata.txt
 * npcdist.txt
 * npcgreet.txt
