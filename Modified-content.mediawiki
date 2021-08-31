@@ -3,7 +3,7 @@
 * strong equips (sword, potion, 2 bows, mace, gold, leather armor)
 * dragonflies attack after return (event, npc text)
 * goblins instead of dragonflies
-* dragonflies spawn point near dotg pedestal
+* dragonflies spawn points (2) near dotg pedestal
 * shuffled chests (just copy from modded version)
 * new npcs:
 ** Master sword teacher (Tugor Slicer)
@@ -20,7 +20,8 @@
 * fire resistance well gives 5 skillpoints and some endurance the first time, also fire res works on entire party
 * luck well transports to Sir BunGleau's Panoply if have quest
 * three horseshoes near start
-* no malwick (?)
+* no malwick, random peasant instead (which still has wand however)
+* no red swordsman
 
 ==== Temple of the Moon ====
 * merchant tea
@@ -188,15 +189,16 @@
 
 == Files ==
 Files marked with (?) I'm not sure if they will be different, if they will, I will process them.
-* mapstats.txt
-* quests.txt
-* monsters.txt
-* 2DEvents.txt
-* autonote.txt
+* <del>mapstats.txt</del>
+* <del>quests.txt</del>
+* <del>monsters.txt</del>
+* 2DEvents.txt - check/remake this
+* <del>autonote.txt</del>
+* <del>awards.txt</del>
 * history.txt (?)
 * hostile.txt (?)
 * <del>items.txt</del>
-* npcdata.txt
+* npcdata.txt - new entries process pictures/events/greetings
 * npcdist.txt
 * npcgreet.txt
 * npcgroup.txt (?)
