@@ -21,7 +21,8 @@
 * luck well transports to Sir BunGleau's Panoply if have quest
 * three horseshoes near start
 * no malwick, random peasant instead (which still has wand however)
-* no red swordsman
+* no brent filiant (red swordsman)
+* ailyssa the bard / sally increased hp
 
 ==== Temple of the Moon ====
 * merchant tea
@@ -41,6 +42,7 @@
 * geppetto's thermos
 * saints of selinas scroll
 * strong equips (boots of armor class near entry from harmondale), 1200 gold?
+* more cauldrons in middle area
 
 ==== Haunted Mansion ====
 * Possibly chests?
@@ -192,30 +194,30 @@ Files marked with (?) I'm not sure if they will be different, if they will, I wi
 * <del>mapstats.txt</del>
 * <del>quests.txt</del>
 * <del>monsters.txt</del>
-* 2DEvents.txt - check/remake this
+* <del>2DEvents.txt</del> - partially done, check armor/weapon/item etc. shops
 * <del>autonote.txt</del>
 * <del>awards.txt</del>
 * history.txt (?)
 * hostile.txt (?)
-* <del>items.txt</del>
-* npcdata.txt - new entries process pictures/events/greetings
-* npcdist.txt
-* npcgreet.txt
-* npcgroup.txt (?)
-* npcnews.txt
+* <del>items.txt</del> - but weapons from MM6/MM8 should be buffed too, this isn't done yet
+* <del>npcdata.txt</del>
+* <del>npcdist.txt</del> - merge doesn't use it
+* <del>npcgreet.txt</del>
+* <del>npcgroup.txt</del> - not changed in rev4
+* <del>npcnews.txt</del>
 * npcprof.txt (?)
 * npctext.txt
-* npctopic.txt
+* <del>npctopic.txt</del>
 * placemon.txt
 * potion.txt (?)
 * potnotes.txt (?)
 * rnditems.txt (?)
-* scroll.txt
-* skilldes.txt (?)
-* spcitems.txt (?)
-* stats.txt (?)
-* stditems.txt
-* trans.txt
+* <del>scroll.txt</del>
+* <del>skilldes.txt</del>
+* <del>spcitems.txt</del>
+* <del>stats.txt</del> - not changed in rev4
+* <del>stditems.txt</del>
+* <del>trans.txt</del>
 
 == Other ==
 * new item icons (possible some conflicts with paperdolls, or for example caravaneer's crossbow which was taken from MM8 will be duplicated)
@@ -225,6 +227,13 @@ Files marked with (?) I'm not sure if they will be different, if they will, I wi
 * MM6/MM8 weapons should have buffed damage as well
 * no fire expert
 * make grognard's cutlass unsellable so player doesn't fuck themselves up
+* horseshoes are shown as wasp stingers on the map, and poppy pods from mm7 as those from mm8
+* blayze's quest change to work with 5 players
+* fix classes promoting (different class consts in merge)
+* allow to promote players even after finishing promotion quests (if player hires new characters)
+* cauldrons grant more resistances
+* pedestals cast spells at 5 GM (not specific to rev4)
+* quests/events which operate on party members should work on all 5
 
 == Changes to consider ==
 * buff magic, as weapons got buffed
@@ -237,8 +246,12 @@ Files marked with (?) I'm not sure if they will be different, if they will, I wi
 * increase rewards you get from stat breakpoints
 * consider adding fire expert after completing scroll of wonka quest
 * fix bracada teleporters
-* modernize harmondale teleportal hub (give proper destination selection)
+* modernize harmondale teleportal hub (give proper destination selection) - idea: npc which has picture of a portal, greeting as old text, presenting teleportation options as dialog options which have the right evt.CanShowTopic checks
 * add some warlocks to tunnels to eofol, as only physical damage inducing mobs is boring
+* add optional skill table from Maestro's mod
+
+== Notes ==
+* When changing maps, add 51 to each NPCGroup
 
 == Workflow ==
 # Play through original MM7 Rev4 mod fully, making frequent saves in new slots and making notes of changes from vanilla
