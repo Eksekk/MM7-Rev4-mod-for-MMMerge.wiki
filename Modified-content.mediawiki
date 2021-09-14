@@ -2,7 +2,7 @@
 === Emerald Island ===
 * strong equips (sword, potion, 2 bows, mace, gold, leather armor)
 * dragonflies attack after return (event, npc text)
-* goblins instead of dragonflies
+* goblins instead of dragonflies, probably more spawnpoints
 * dragonflies spawn points (2) near dotg pedestal
 * shuffled chests (just copy from modded version)
 * new npcs:
@@ -20,17 +20,17 @@
 * fire resistance well gives 5 skillpoints and some endurance the first time, also fire res works on entire party
 * luck well transports to Sir BunGleau's Panoply if have quest
 * three horseshoes near start
-* no malwick, random peasant instead (which still has wand however)
+* no malwick, random peasant instead (which still has wand when killed however, possibly a bug)
 * no brent filiant (red swordsman)
 * ailyssa the bard / sally increased hp
 
 ==== Temple of the Moon ====
-* merchant tea
-* thieves instead of ?
-* Adventurers dropping new items (blaster, contestant's shield) (and angry from the beginning - only green ones)
+* <del>merchant tea</del>
+* <del>thieves instead of rats</del>
+* <del>Adventurers dropping new items (blaster, contestant's shield)</del> (and angry from the beginning - only green ones (check this))
 * No floor tile, staff instead
-* chests
-* modified spawnpoints
+* <del>chests</del>
+* <del>modified spawnpoints</del>
 
 ==== Dragon Cave ====
 * entry forbidden unless having Ring of Unwarding
@@ -43,6 +43,7 @@
 * saints of selinas scroll
 * strong equips (boots of armor class near entry from harmondale), 1200 gold?
 * more cauldrons in middle area
+* new spawnpoint near entry from harmondale
 
 ==== Haunted Mansion ====
 * Possibly chests?
@@ -59,8 +60,8 @@
 * check maps for spawns
 
 ==== Stone City ====
-* Chests (gemstones)
-* Perception tea
+* <del>Chests (gemstones)</del>
+* <del>Perception tea</del>
 * Quest which rewards rings +200 to hp
 
 === Harmondale ===
@@ -83,11 +84,13 @@
 * Thieves instead of rats (?)
 * Chests (blue dragon's cabinet, other changes)
 * elemental totem
+* phasing cauldron in prison
 
 ==== White Cliff Caverns ====
-* rename (?)
 * unenterable unless having master earth magic quest
-* earth elementals, trolls (?)
+* earth elementals, trolls fighting with eachother
+* <del>boots of earth resistance</del>
+* <del>chests</del>
 
 === Tularean Forest ===
 * saints of selinas scroll
@@ -96,13 +99,15 @@
 * Darron Temper as NPC on map
 
 ==== Clanker's Laboratory ====
-* rename to The Coding Fortress
-* BDJ, Promotion Brazier
+* <del>rename to The Coding Fortress</del>
+* <del>BDJ, Promotion Brazier</del>
 
 ==== Tularean Caves ====
-* rename to The Gauntlet
-* rules of the Gauntlet in chest
-* scripts
+* <del>rename to The Gauntlet</del>
+* <del>rules of the Gauntlet in chest</del>
+* <del>scripts</del>
+* <del>spawns, placed monsters, chests</del>, phasing brazier of succor
+* town portal shouldn't work here
 
 === Erathia ===
 * saints of selinas scroll
@@ -113,16 +118,17 @@
 * Brianna's Brandy (identify item tea)
 
 ==== The Erathian sewers ====
-* disarm trap expert only learnable here
+* <del>disarm trap expert only learnable here</del>
 
 ==== The Hidden Tomb ====
 * Rename to the Kennel
-* new monsters (?)
+* new monsters (manticores)
 * Quest from Queen Catherine
 
 === Bracada Desert ===
 * Bartholomew Hume as NPC on map
 * Home portal
+* teleport to Emerald Island
 
 ==== Red Dwarf Mines ====
 * Learning tea
@@ -140,7 +146,8 @@
 * chests
 
 ==== Titan's Stronghold ====
-* totems, torches
+* <del>totems, torches</del>
+* <del>hydras</del>
 
 === Tatalia ===
 * Home portal
@@ -150,18 +157,22 @@
 
 ==== Wromthrax's Cave ====
 * Unenterable normally, changed to BunGleau's Panoply
+* monsters
 * BunGleau's items lying around
 
 === Evenmorn Island ===
 * Modified behavior of druid circle
 * Home portal
 * Chest with evenmorn key
-* insta-respawn
+* <del>insta-respawn</del>
 
 ==== Church of the Moon ====
 * Chests (golem leg moved there)
 
-=== The Strange Temple ===
+=== Shoals ===
+* chests (probably no temple in a bottle)
+
+==== The Strange Temple ====
 * events
 * items
 * monsters
@@ -172,7 +183,7 @@
 * lady kathryn
 
 ==== Church of the Moon ====
-* chests?
+* <del>chests</del>
 
 == Quests ==
 * modified main questline
@@ -197,21 +208,21 @@ Files marked with (?) I'm not sure if they will be different, if they will, I wi
 * <del>2DEvents.txt</del> - partially done, check armor/weapon/item etc. shops
 * <del>autonote.txt</del>
 * <del>awards.txt</del>
-* history.txt (?)
-* hostile.txt (?)
-* <del>items.txt</del> - but weapons from MM6/MM8 should be buffed too, this isn't done yet
+* <del>history.txt (?)</del>
+* hostile.txt (?) - probably yes (earth elemental/troll), process with script
+* <del>items.txt</del> - but weapons from MM6/MM8 should be buffed too, this isn't done yet, also change spriteIndex - generate mappings with script
 * <del>npcdata.txt</del>
 * <del>npcdist.txt</del> - merge doesn't use it
 * <del>npcgreet.txt</del>
 * <del>npcgroup.txt</del> - not changed in rev4
 * <del>npcnews.txt</del>
-* npcprof.txt (?)
-* npctext.txt
+* <del>npcprof.txt</del> - not existing in merge
+* <del>npctext.txt</del>
 * <del>npctopic.txt</del>
-* placemon.txt
+* <del>placemon.txt</del>
 * potion.txt (?)
 * potnotes.txt (?)
-* rnditems.txt (?)
+* <del>rnditems.txt (?)</del> - not changed
 * <del>scroll.txt</del>
 * <del>skilldes.txt</del>
 * <del>spcitems.txt</del>
@@ -227,7 +238,7 @@ Files marked with (?) I'm not sure if they will be different, if they will, I wi
 * MM6/MM8 weapons should have buffed damage as well
 * no fire expert
 * make grognard's cutlass unsellable so player doesn't fuck themselves up
-* horseshoes are shown as wasp stingers on the map, and poppy pods from mm7 as those from mm8
+* horseshoes are shown as wasp stingers on the map, and poppy pods from mm7 as those from mm8 - PROCESS ADDITIONAL REV4 ITEM SpriteIndex
 * blayze's quest change to work with 5 players
 * fix classes promoting (different class consts in merge)
 * allow to promote players even after finishing promotion quests (if player hires new characters)
@@ -236,9 +247,10 @@ Files marked with (?) I'm not sure if they will be different, if they will, I wi
 * quests/events which operate on party members should work on all 5
 
 == Changes to consider ==
-* buff magic, as weapons got buffed
+* buff magic, as weapons got buffed - https://discord.com/channels/296507109997019137/795807513924075540/885652476668313671 - way to change damage of only player spells
 * add option to turn off meditation mana regen
 * make whole game harder, especially money-wise
+* heavily increase mapstats spawns in other continents
 * Give normal respawn rate to Evenmorn Island, insta-respawn is very annoying and abuse-prone
 * change dual class system to work with MM6/MM8 classes
 * master level magic guilds to sell all spells
@@ -246,12 +258,35 @@ Files marked with (?) I'm not sure if they will be different, if they will, I wi
 * increase rewards you get from stat breakpoints
 * consider adding fire expert after completing scroll of wonka quest
 * fix bracada teleporters
-* modernize harmondale teleportal hub (give proper destination selection) - idea: npc which has picture of a portal, greeting as old text, presenting teleportation options as dialog options which have the right evt.CanShowTopic checks
+* <del>modernize harmondale teleportal hub (give proper destination selection) - idea: npc which has picture of a portal, greeting as old text, presenting teleportation options as dialog options which have the right evt.CanShowTopic checks</del>
 * add some warlocks to tunnels to eofol, as only physical damage inducing mobs is boring
-* add optional skill table from Maestro's mod
+* add optional skill table from Maestro's mod (with some changes from Merge active)
+* skill barrels and wonka quest other sparkles
+* maybe preserve warlock promotion quest?
 
 == Notes ==
 * When changing maps, add 51 to each NPCGroup
+* Disarm trap expert only learnable in Erathian Sewers only applies to Antagarich RN, but I might change it in the future (it's easy to do)
+
+== Current bugs ==
+If you encounter a bug not on this list, please send me the savegame and Merge version you're using, along with a clear description of the bug and possibly steps to reproduce (unless they're obvious).
+* [major] When talking with NPCs, sometimes there appears only 1 topic added through events when there should multiple. Solution: exit NPC screen and talk to NPC again. This is most pronounced in class changing feature, where BDJ will show only 1 option unless talked to again. Also happens with modernized Harmondale Teleportal Hub.
+* [medium] When starting new game, after BDJ screen popping up, there will be random NPCs screens popping up. Easy solution: move second time into space where BDJ will talk to you, so his screen will show up again. After that, no more NPCs will pop up. Possible solution - create evt file with event's code and not in lua?
+* [medium] Preplaced monsters (single monsters placed on map, as opposed to spawns which spawn groups of enemies) can have their stats modified. What concerns this bug is that these no longer work, instead being the monster default. So for example Lord Godwinson is normal plate fighter instead of terminator, and BDJ is a little wimpy wizard (visible from the start, no need to summon him).
+
+== Areas with preplaced monsters ==
+* d08.blv
+* d12.blv
+* possibly d16.blv (idk if stats changed from default) (Vampire) (it's possible that he drops vampire cloak, don't overwrite this)
+* d21.blv (Greckaw, near ooze chest)
+* d28.blv (dragons)
+* d29.blv (messenger)
+* out01 (Sally & Ailyssa the Bard)
+
+== Credits ==
+* cthscr (helping me in various issues)
+* GrayFace (helping me in various issues)
+* CognitiveDesign (helping me in various issues)
 
 == Workflow ==
 # Play through original MM7 Rev4 mod fully, making frequent saves in new slots and making notes of changes from vanilla
