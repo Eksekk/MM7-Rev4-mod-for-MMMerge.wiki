@@ -29,7 +29,7 @@
 * <del>merchant tea</del>
 * <del>thieves instead of rats</del>
 * <del>Adventurers dropping new items (blaster, contestant's shield)</del> (and angry from the beginning - only green ones (check this))
-* No floor tile, staff instead
+* <del>No floor tile, staff instead</del>
 * <del>chests</del>
 * <del>modified spawnpoints</del>
 
