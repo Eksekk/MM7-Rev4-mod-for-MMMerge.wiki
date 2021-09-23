@@ -67,19 +67,19 @@
 * Quest which rewards rings +200 to hp
 
 === Harmondale ===
-* saints of selinas scroll
-* strong equips (bow of carnage, amulet of plenty and gold near Land of the Giants shrine)
-* harmondale teleportal hub
+* <del>saints of selinas scroll</del>
+* <del>strong equips (bow of carnage, amulet of plenty and gold near Land of the Giants shrine)</del>
+* <del>harmondale teleportal hub</del>
 * npc when first arriving in harmondale about Festival of the Five Moons (Wren Wilder)
 * Judge topic "I lost it" should not give items and have custom message
-* Davrik's Signet quest giver moved to Erathia and rewards also another "Home key"
-* Gatekeeper Woes! text topic in cathedral
-* chests
+* <del>Davrik's Signet quest giver moved to Erathia and rewards also another "Home key"</del>
+* <del>Gatekeeper Woes! text topic in cathedral</del>
+* <del>chests</del>
 * Illene Farswell Harmondale Teleportal Hub text topic
-* Lenord Skinner moved to Bill Lasker
-* random horseshoes near goblin fort
-* more horseshoes
-* random gold near right side of the map
+* <del>Lenord Skinner moved to Bill Lasker</del>
+* <del>random horseshoes near goblin fort</del>
+* <del>more horseshoes</del>
+* <del>random gold near right side of the map</del>
 
 ==== Castle Harmondale ====
 * <del>teleporter torches</del>
@@ -91,8 +91,8 @@
 * <del>phasing cauldron in prison</del>
 
 ==== White Cliff Caverns ====
-* unenterable unless having master earth magic quest
-* earth elementals, trolls fighting with eachother
+* <del>unenterable unless having master earth magic quest</del>
+* <del>earth elementals, trolls fighting with eachother</del>
 * <del>boots of earth resistance</del>
 * <del>chests</del>
 
@@ -182,11 +182,11 @@
 === Evenmorn Island ===
 * Modified behavior of druid circle
 * Home portal
-* Chest with evenmorn key
+* Chests (evenmorn key)
 * <del>insta-respawn</del>
 
 ==== Church of the Moon ====
-* Chests (golem leg moved there)
+* <del>Chests (golem leg moved there)</del>
 
 === Shoals ===
 * chests (probably no temple in a bottle)
@@ -198,13 +198,6 @@
 * monsters (preplaced, maybe spawns)
 * quests (archmage promotion & main)
 * book of unmakings can be learned - maybe fix this (with evt.UseItemEffects, return 0 function)
-
-=== Evenmorn Island ===
-* instant respawn
-* lady kathryn
-
-==== Church of the Moon ====
-* <del>chests</del>
 
 === Temple of Light ===
 * Possibly chests
@@ -233,7 +226,7 @@ Files marked with (?) I'm not sure if they will be different, if they will, I wi
 * <del>autonote.txt</del>
 * <del>awards.txt</del>
 * <del>history.txt (?)</del>
-* hostile.txt (?) - probably yes (earth elemental/troll), process with script
+* <del>hostile.txt (?) - probably yes (earth elemental/troll), process with script</del> - NOT CHANGED
 * <del>items.txt</del> - but weapons from MM6/MM8 should be buffed too, this isn't done yet, also change spriteIndex - generate mappings with script
 * <del>npcdata.txt</del>
 * <del>npcdist.txt</del> - merge doesn't use it
