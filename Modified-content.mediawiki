@@ -23,6 +23,7 @@
 * no malwick, random peasant instead (which still has wand when killed however, possibly a bug)
 * no brent filiant (red swordsman)
 * ailyssa the bard / sally increased hp
+* count zero
 
 ==== Temple of the Moon ====
 * <del>merchant tea</del>
@@ -33,9 +34,9 @@
 * <del>modified spawnpoints</del>
 
 ==== Dragon Cave ====
-* entry forbidden unless having Ring of Unwarding
-* three dragons
-* they drop watcher's ring of elemental fire
+* <del>entry forbidden unless having Ring of Unwarding</del>
+* <del>three dragons</del>
+* <del>they drop watcher's ring of elemental fire</del>
 
 === Barrow Downs ===
 * strong spiders instead of gogs
@@ -44,6 +45,7 @@
 * strong equips (boots of armor class near entry from harmondale), 1200 gold?
 * more cauldrons in middle area
 * new spawnpoint near entry from harmondale
+* possible new spawnpoint near entry from bracada
 
 ==== Haunted Mansion ====
 * Possibly chests?
@@ -66,7 +68,7 @@
 
 === Harmondale ===
 * saints of selinas scroll
-* strong equips (bow of carnage and amulet of plenty near Land of the Giants shrine)
+* strong equips (bow of carnage, amulet of plenty and gold near Land of the Giants shrine)
 * harmondale teleportal hub
 * npc when first arriving in harmondale about Festival of the Five Moons (Wren Wilder)
 * Judge topic "I lost it" should not give items and have custom message
@@ -76,15 +78,17 @@
 * Illene Farswell Harmondale Teleportal Hub text topic
 * Lenord Skinner moved to Bill Lasker
 * random horseshoes near goblin fort
+* more horseshoes
+* random gold near right side of the map
 
 ==== Castle Harmondale ====
-* teleporter torches
-* stamina tea
-* new spawnpoints (upper)
-* Thieves instead of rats (?)
-* Chests (blue dragon's cabinet, other changes)
-* elemental totem
-* phasing cauldron in prison
+* <del>teleporter torches</del>
+* <del>stamina tea</del>
+* <del>new spawnpoints (upper)</del>
+* <del>Thieves instead of rats (?)</del>
+* <del>Chests (blue dragon's cabinet, other changes)</del>
+* <del>elemental totem</del>
+* <del>phasing cauldron in prison</del>
 
 ==== White Cliff Caverns ====
 * unenterable unless having master earth magic quest
@@ -116,6 +120,8 @@
 * Tony Tunes should sell town portal passes
 * fix small bug in town portal code: take item only after transporting party, so you will still have town portal pass after loading autosave
 * Brianna's Brandy (identify item tea)
+* messenger on matter of utmost urgency (it happened to me after doing the strange temple part 1)
+* myrta bumblebee
 
 ==== The Erathian sewers ====
 * <del>disarm trap expert only learnable here</del>
@@ -124,6 +130,10 @@
 * Rename to the Kennel
 * new monsters (manticores)
 * Quest from Queen Catherine
+* different entrance text
+* difficulty is alright (need to pull carefully), no need to boost it
+* journal of experiments in chest
+* completing this quest gives award "queen's champions"
 
 === Bracada Desert ===
 * Bartholomew Hume as NPC on map
@@ -154,11 +164,20 @@
 * saints of selinas scroll
 * Crossbowmen near trolls hostile
 * chests?
+* preserve mmmerge adventurer's inn enter event
+
+==== The Wine Cellar ====
+* vampire's cape in prison
 
 ==== Wromthrax's Cave ====
 * Unenterable normally, changed to BunGleau's Panoply
 * monsters
 * BunGleau's items lying around
+* named dragons, one of them drops blue dragon's key, hydras
+* items are invisible when equipped
+
+==== Mercenary Guild ====
+* difficulty is ok, maybe nerf swordsman spawn a little bit
 
 === Evenmorn Island ===
 * Modified behavior of druid circle
@@ -173,10 +192,12 @@
 * chests (probably no temple in a bottle)
 
 ==== The Strange Temple ====
-* events
-* items
-* monsters
+* events (FIRST:) (pedestal should transport here, after function as normal, then talk with hole in the wall near sword, push levers, get teleported to sword and monsters hostile), need to have book of unmakings in order to leave, get transported to school of sorcery
+(SECOND:) 
+* items (blasters & artifacts & book of unmakings in the sword area)
+* monsters (preplaced, maybe spawns)
 * quests (archmage promotion & main)
+* book of unmakings can be learned - maybe fix this (with evt.UseItemEffects, return 0 function)
 
 === Evenmorn Island ===
 * instant respawn
@@ -184,6 +205,9 @@
 
 ==== Church of the Moon ====
 * <del>chests</del>
+
+=== Temple of Light ===
+* Possibly chests
 
 == Quests ==
 * modified main questline
@@ -234,15 +258,15 @@ Files marked with (?) I'm not sure if they will be different, if they will, I wi
 * new item icons (possible some conflicts with paperdolls, or for example caravaneer's crossbow which was taken from MM8 will be duplicated)
 * expert disarm trap learnable only in Erathian Sewers
 * town portal not working until completing archmage promotion
-* barrels give +5 to stat instead of +2
+* <del>barrels give +5 to stat instead of +2</del>
 * MM6/MM8 weapons should have buffed damage as well
 * no fire expert
 * make grognard's cutlass unsellable so player doesn't fuck themselves up
-* horseshoes are shown as wasp stingers on the map, and poppy pods from mm7 as those from mm8 - PROCESS ADDITIONAL REV4 ITEM SpriteIndex
+* <del>horseshoes are shown as wasp stingers on the map, and poppy pods from mm7 as those from mm8 - PROCESS ADDITIONAL REV4 ITEM SpriteIndex</del>
 * blayze's quest change to work with 5 players
-* fix classes promoting (different class consts in merge)
+* <del>fix classes promoting (different class consts in merge)</del>
 * allow to promote players even after finishing promotion quests (if player hires new characters)
-* cauldrons grant more resistances
+* <del>cauldrons grant more resistances</del>
 * pedestals cast spells at 5 GM (not specific to rev4)
 * quests/events which operate on party members should work on all 5
 
@@ -263,16 +287,24 @@ Files marked with (?) I'm not sure if they will be different, if they will, I wi
 * add optional skill table from Maestro's mod (with some changes from Merge active)
 * skill barrels and wonka quest other sparkles
 * maybe preserve warlock promotion quest?
+* restore original behavior of genie lamps
+* increase spiders body radius in dmonlist.bin - they are unhittable with spells currently
+* change potions/potion bottles look into mm7 ones
+* add possibility to become dark GM
 
 == Notes ==
 * When changing maps, add 51 to each NPCGroup
 * Disarm trap expert only learnable in Erathian Sewers only applies to Antagarich RN, but I might change it in the future (it's easy to do)
+* Currently class changing feature supports only MM7 classes - if you use MM8 ones or you are not fully promoted, BDJ will say you do not qualify and further class changings will not occur and you won't be able to advance the quest. Don't use MM8 classes!
+* changes in hostile.txt: vampire and swordsman set to 0 for each other to make count zero on EI not fight with guards
 
 == Current bugs ==
 If you encounter a bug not on this list, please send me the savegame and Merge version you're using, along with a clear description of the bug and possibly steps to reproduce (unless they're obvious).
 * [major] When talking with NPCs, sometimes there appears only 1 topic added through events when there should multiple. Solution: exit NPC screen and talk to NPC again. This is most pronounced in class changing feature, where BDJ will show only 1 option unless talked to again. Also happens with modernized Harmondale Teleportal Hub.
 * [medium] When starting new game, after BDJ screen popping up, there will be random NPCs screens popping up. Easy solution: move second time into space where BDJ will talk to you, so his screen will show up again. After that, no more NPCs will pop up. Possible solution - create evt file with event's code and not in lua?
-* [medium] Preplaced monsters (single monsters placed on map, as opposed to spawns which spawn groups of enemies) can have their stats modified. What concerns this bug is that these no longer work, instead being the monster default. So for example Lord Godwinson is normal plate fighter instead of terminator, and BDJ is a little wimpy wizard (visible from the start, no need to summon him).
+* [medium] <del>Preplaced monsters (single monsters placed on map, as opposed to spawns which spawn groups of enemies) can have their stats modified. What concerns this bug is that these no longer work, instead being the monster default. So for example Lord Godwinson is normal plate fighter instead of terminator, and BDJ is a little wimpy wizard (visible from the start, no need to summon him).</del> Partially fixed now.
+* [very minor] Phasing cauldron and phasing brazier of succor don't phase
+* [minor] SBG's blessed items show red "no icon found" circle when equipped
 
 == Areas with preplaced monsters ==
 * d08.blv
