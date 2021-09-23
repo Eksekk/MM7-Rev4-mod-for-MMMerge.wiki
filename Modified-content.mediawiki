@@ -1,11 +1,11 @@
 == Maps ==
 === Emerald Island ===
-* strong equips (sword, potion, 2 bows, mace, gold, leather armor)
+* <del>strong equips (sword, potion, 2 bows, mace, gold, leather armor)</del>
 * dragonflies attack after return (event, npc text)
-* goblins instead of dragonflies, probably more spawnpoints
-* dragonflies spawn points (2) near dotg pedestal
-* shuffled chests (just copy from modded version)
-* new npcs:
+* <del>goblins instead of dragonflies, probably more spawnpoints</del>
+* <del>dragonflies spawn points (2) near dotg pedestal</del>
+* <del>shuffled chests (just copy from modded version)</del>
+* <del>new npcs:</del>
 ** Master sword teacher (Tugor Slicer)
 ** Blayze
 ** Daedalus Falk
@@ -16,14 +16,14 @@
 ** Jack Tellmar
 ** Donna Wyrith text topics
 ** todo: complete
-* scroll of Wonka quest
-* fire resistance well gives 5 skillpoints and some endurance the first time, also fire res works on entire party
+* <del>scroll of Wonka quest</del>
+* <del>fire resistance well gives 5 skillpoints and some endurance the first time, also fire res works on entire party</del>
 * luck well transports to Sir BunGleau's Panoply if have quest
-* three horseshoes near start
-* no malwick, random peasant instead (which still has wand when killed however, possibly a bug)
-* no brent filiant (red swordsman)
-* ailyssa the bard / sally increased hp
-* count zero
+* <del>three horseshoes near start</del>
+* <del>no malwick, random peasant instead (which still has wand when killed however, possibly a bug)</del>
+* <del>no brent filiant (red swordsman)</del>
+* <del>ailyssa the bard / sally increased hp</del>
+* <del>count zero</del>
 
 ==== Temple of the Moon ====
 * <del>merchant tea</del>
