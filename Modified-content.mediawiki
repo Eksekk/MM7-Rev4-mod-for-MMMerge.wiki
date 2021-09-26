@@ -39,14 +39,14 @@
 * <del>they drop watcher's ring of elemental fire</del>
 
 === Barrow Downs ===
-* strong spiders instead of gogs
-* geppetto's thermos
-* saints of selinas scroll
-* strong equips (boots of armor class near entry from harmondale), 1200 gold?
-* more cauldrons in middle area
-* new spawnpoint near entry from harmondale
-* possible new spawnpoint near entry from bracada
-* check map for other spawns
+* <del>strong spiders instead of gogs</del>
+* <del>geppetto's thermos</del>
+* <del>saints of selinas scroll</del>
+* <del>strong equips (boots of armor class near entry from harmondale), 1200 gold</del>
+* <del>more cauldrons in middle area</del>
+* <del>new spawnpoint near entry from harmondale</del>
+* <del>possible new spawnpoint near entry from bracada - no</del>
+* <del>check map for other spawns</del>
 
 ==== Haunted Mansion ====
 * Possibly chests?
@@ -112,7 +112,7 @@
 * <del>rules of the Gauntlet in chest</del>
 * <del>scripts</del>
 * <del>spawns, placed monsters, chests</del>, phasing brazier of succor
-* town portal shouldn't work here
+* <del>town portal shouldn't work here</del>
 
 === Erathia ===
 * <del>saints of selinas scroll</del>
@@ -154,20 +154,20 @@
 * <del>map giver (NPC)</del> (note: I changed his group because he was hostile by default, idk why)
 
 === Avlee ===
-* Watcher's Ring of Elemental Water
-* Home portal
-* chests
+* <del>Watcher's Ring of Elemental Water</del>
+* <del>Home portal</del>
+* <del>chests</del>
 
 ==== Titan's Stronghold ====
 * <del>totems, torches</del>
 * <del>hydras</del>
 
 === Tatalia ===
-* Home portal
-* saints of selinas scroll
+* <del>Home portal</del>
+* <del>saints of selinas scroll</del>
 * Crossbowmen near trolls hostile
-* chests?
-* preserve mmmerge adventurer's inn enter event
+* <del>chests?</del>
+* <del>preserve mmmerge adventurer's inn enter event</del>
 
 ==== The Wine Cellar ====
 * vampire's cape in prison
@@ -184,26 +184,31 @@
 
 === Evenmorn Island ===
 * Modified behavior of druid circle
-* Home portal
-* Chests (evenmorn key)
+* <del>Home portal</del>
+* <del>Chests (evenmorn key)</del>
 * <del>insta-respawn</del>
+* <del>enemies which appear at the strict endgame (invisible by default, made visible by event)</del>
 
 ==== Church of the Moon ====
 * <del>Chests (golem leg moved there)</del>
 
 === Shoals ===
-* chests (probably no temple in a bottle)
+* <del>chests (probably no temple in a bottle)</del>
 
 ==== The Strange Temple ====
 * events (FIRST:) (pedestal should transport here, after function as normal, then talk with hole in the wall near sword, push levers, get teleported to sword and monsters hostile), need to have book of unmakings in order to leave, get transported to school of sorcery
-(SECOND:) 
-* items (blasters & artifacts & book of unmakings in the sword area)
+(SECOND:) Enemies in the Pit friendly after reading "erathia has been betrayed", small house unenterable, need to receive the blessings, small house enterable, after entering house maximus speaks, liches fighting with the devils, strange torch teleports to the strange temple, many enemies after teleporting, after learn blaster & dark magic
+* items (blasters & artifacts & book of unmakings in the sword area & sun/moon cloaks)
 * monsters (preplaced, maybe spawns)
 * quests (archmage promotion & main)
 * book of unmakings can be learned - maybe fix this (with evt.UseItemEffects, return 0 function)
+* consider adding one more blaster (party size now 5)
 
 === Temple of Light ===
 * Possibly chests
+
+=== The Small House ===
+* chests
 
 == Quests ==
 * modified main questline
