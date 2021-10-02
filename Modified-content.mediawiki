@@ -52,15 +52,36 @@
 * Possibly chests?
 
 ==== Barrow II ====
-* chests
+* <del>chests</del>
 
 ==== Barrow IV ====
-* scroll of wonka in chest
-* spawnpoints?
+* <del>scroll of wonka in chest</del>
+* <del>spawnpoints</del>
+
+==== Barrow X ====
+* <del>spawnpoints</del>
+
+==== Barrow XV ====
+* <del>spawnpoints</del>
+
+==== Barrow IX ====
+* <del>spawnpoints</del>
+* <del>strange torch</del>
+
+==== Barrow VI ====
+* <del>spawnpoints</del>
+* <del>items (key) lying on the floor</del>
+
+==== Barrow I ====
+* <del>spawnpoints</del>
+
+==== Barrow VIII ====
+* <del>spawnpoints</del>
+* <del>items (key) on the floor in hidden cache</del>
 
 ==== All barrows ====
-* some changes in events (different entry locations)
-* check maps for spawns
+* <del>some changes in events (different entry locations)</del>
+* <del>check maps for spawns</del>
 
 ==== Stone City ====
 * <del>Chests (gemstones)</del>
@@ -152,6 +173,17 @@
 * <del>Home portal</del>
 * <del>chests (one of golem legs moved to Evenmorn Island)</del>
 * <del>map giver (NPC)</del> (note: I changed his group because he was hostile by default, idk why)
+
+==== William Setag's Tower ====
+* renamed to The Treasury
+* spawns
+* allied npcs down
+* chests
+* different entrance text
+* need to have key to exit to the vault
+
+==== The Vault ====
+* grate key, dropped by dragon at the end
 
 === Avlee ===
 * <del>Watcher's Ring of Elemental Water</del>
@@ -257,7 +289,7 @@ Files marked with (?) I'm not sure if they will be different, if they will, I wi
 
 == Other ==
 * new item icons (possible some conflicts with paperdolls, or for example caravaneer's crossbow which was taken from MM8 will be duplicated)
-* expert disarm trap learnable only in Erathian Sewers
+* <del>expert disarm trap learnable only in Erathian Sewers</del>
 * town portal not working until completing archmage promotion
 * <del>barrels give +5 to stat instead of +2</del>
 * MM6/MM8 weapons should have buffed damage as well
@@ -280,15 +312,15 @@ Files marked with (?) I'm not sure if they will be different, if they will, I wi
 * change dual class system to work with MM6/MM8 classes
 * master level magic guilds to sell all spells
 * restore trumpet quest
-* increase rewards you get from stat breakpoints
+* <del>increase rewards you get from stat breakpoints</del>
 * consider adding fire expert after completing scroll of wonka quest
-* fix bracada teleporters
+* <del>fix bracada teleporters</del>
 * <del>modernize harmondale teleportal hub (give proper destination selection) - idea: npc which has picture of a portal, greeting as old text, presenting teleportation options as dialog options which have the right evt.CanShowTopic checks</del>
 * add some warlocks to tunnels to eofol, as only physical damage inducing mobs is boring
 * add optional skill table from Maestro's mod (with some changes from Merge active)
 * skill barrels and wonka quest other sparkles
 * maybe preserve warlock promotion quest?
-* restore original behavior of genie lamps
+* <del>restore original behavior of genie lamps</del>
 * increase spiders body radius in dmonlist.bin - they are unhittable with spells currently
 * change potions/potion bottles look into mm7 ones
 * add possibility to become dark GM
@@ -299,15 +331,15 @@ Files marked with (?) I'm not sure if they will be different, if they will, I wi
 * Currently class changing feature supports only MM7 classes - if you use MM8 ones or you are not fully promoted, BDJ will say you do not qualify and further class changings will not occur and you won't be able to advance the quest. Don't use MM8 classes!
 * changes in hostile.txt: vampire and swordsman set to 0 for each other to make count zero on EI not fight with guards
 * Currently custom Rev4 skill barrels and other enhancing events provide effect only once, to the party you are currently having, so you can't dismiss somebody, hire someone else and use the boost again. I may change it at a future date.
-* This mod incorporates some optional fixes from GrayFace's patch, mainly fixes Bracada teleporters so instead of two teleporting to temple one teleports to shops. Also dock teleporter is fixed to teleport on the ground so you don't take fall damage upon moving forward.
+* This mod incorporates some optional fixes from GrayFace's patch, namely fixes Bracada teleporters so instead of two teleporting to temple one teleports to shops. Also dock teleporter is fixed to teleport on the ground so you don't take fall damage upon moving forward.
+* Stat breakpoint rewards are increased in this mod, though not massively. Expect to have several more reward points in the midgame and after.
 
 == Current bugs ==
 If you encounter a bug not on this list, please send me the savegame and Merge version you're using, along with a clear description of the bug and possibly steps to reproduce (unless they're obvious).
-* [major] When talking with NPCs, sometimes there appears only 1 topic added through events when there should multiple. Solution: exit NPC screen and talk to NPC again. This is most pronounced in class changing feature, where BDJ will show only 1 option unless talked to again. Also happens with modernized Harmondale Teleportal Hub.
-* [medium] When starting new game, after BDJ screen popping up, there will be random NPCs screens popping up. Easy solution: move second time into space where BDJ will talk to you, so his screen will show up again. After that, no more NPCs will pop up. Possible solution - create evt file with event's code and not in lua?
-* [medium] <del>Preplaced monsters (single monsters placed on map, as opposed to spawns which spawn groups of enemies) can have their stats modified. What concerns this bug is that these no longer work, instead being the monster default. So for example Lord Godwinson is normal plate fighter instead of terminator, and BDJ is a little wimpy wizard (visible from the start, no need to summon him).</del> Partially fixed now.
-* [very minor] Phasing cauldron and phasing brazier of succor don't phase
-* [minor] SBG's blessed items show red "no icon found" circle when equipped
+* <major> When talking with NPCs, sometimes there appears only 1 topic added through events when there should multiple. Solution: exit NPC screen and talk to NPC again. This is most pronounced in class changing feature, where BDJ will show only 1 option unless talked to again. Also happens with modernized Harmondale Teleportal Hub.
+* <medium> <del>Preplaced monsters (single monsters placed on map, as opposed to spawns which spawn groups of enemies) can have their stats modified. What concerns this bug is that these no longer work, instead being the monster default. So for example Lord Godwinson is normal plate fighter instead of terminator, and BDJ is a little wimpy wizard (visible from the start, no need to summon him).</del> Partially fixed now.
+* <very minor> Phasing cauldron and phasing brazier of succor don't phase
+* <minor> SBG's blessed items show red "no icon found" circle when equipped
 
 == Areas with preplaced monsters ==
 * d08.blv
