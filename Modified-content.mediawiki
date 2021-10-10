@@ -115,7 +115,7 @@
 ==== White Cliff Caverns ====
 * <del>unenterable unless having master earth magic quest</del>
 * <del>earth elementals, trolls fighting with eachother</del>
-* <del>boots of earth resistance</del>
+* <del>boots of earth resistance and artifact instead of cards etc.</del>
 * <del>chests</del>
 
 === Tularean Forest ===
@@ -212,7 +212,7 @@
 * items are invisible when equipped
 
 ==== Mercenary Guild ====
-* difficulty is ok, maybe nerf swordsman spawn a little bit
+* <del>difficulty is ok, maybe nerf swordsman spawn a little bit</del>
 
 === Evenmorn Island ===
 * Modified behavior of druid circle
@@ -231,10 +231,10 @@
 * events (FIRST:) (pedestal should transport here, after function as normal, then talk with hole in the wall near sword, push levers, get teleported to sword and monsters hostile), need to have book of unmakings in order to leave, get transported to school of sorcery
 (SECOND:) Enemies in the Pit friendly after reading "erathia has been betrayed", small house unenterable, need to receive the blessings, small house enterable, after entering house maximus speaks, liches fighting with the devils, strange torch teleports to the strange temple, many enemies after teleporting, after learn blaster & dark magic
 * items (blasters & artifacts & book of unmakings in the sword area & sun/moon cloaks)
-* monsters (preplaced, maybe spawns)
-* quests (archmage promotion & main)
-* book of unmakings can be learned - maybe fix this (with evt.UseItemEffects, return 0 function)
-* consider adding one more blaster (party size now 5)
+* <del>monsters (preplaced, maybe spawns)</del>
+* <del>quests (archmage promotion & main)</del>
+* <del>book of unmakings can be learned - maybe fix this (with evt.UseItemEffects, return 0 function)</del>
+* <del>consider adding one more blaster (party size now 5)</del>
 
 === Temple of Light ===
 * Possibly chests
@@ -292,11 +292,11 @@ Files marked with (?) I'm not sure if they will be different, if they will, I wi
 * <del>expert disarm trap learnable only in Erathian Sewers</del>
 * town portal not working until completing archmage promotion
 * <del>barrels give +5 to stat instead of +2</del>
-* MM6/MM8 weapons should have buffed damage as well
-* no fire expert
+* <del>MM6/MM8 weapons should have buffed damage as well</del>
+* <del>no fire expert</del>
 * make grognard's cutlass unsellable so player doesn't fuck themselves up
 * <del>horseshoes are shown as wasp stingers on the map, and poppy pods from mm7 as those from mm8 - PROCESS ADDITIONAL REV4 ITEM SpriteIndex</del>
-* blayze's quest change to work with 5 players
+* <del>blayze's quest change to work with 5 players</del>
 * <del>fix classes promoting (different class consts in merge)</del>
 * allow to promote players even after finishing promotion quests (if player hires new characters)
 * <del>cauldrons grant more resistances</del>
@@ -325,21 +325,24 @@ Files marked with (?) I'm not sure if they will be different, if they will, I wi
 * change potions/potion bottles look into mm7 ones
 * add possibility to become dark GM
 
-== Notes ==
-* When changing maps, add 51 to each NPCGroup
-* Disarm trap expert only learnable in Erathian Sewers only applies to Antagarich RN, but I might change it in the future (it's easy to do)
+== Notes for others ==
+* Disarm trap expert only learnable in Erathian Sewers only applies to Antagarich RN, but I might change it in the future (it's easy to do), the same situation is with fire expert and master elemental magics (on Antagarich most require completing quest first, on other continents they don't)
 * Currently class changing feature supports only MM7 classes - if you use MM8 ones or you are not fully promoted, BDJ will say you do not qualify and further class changings will not occur and you won't be able to advance the quest. Don't use MM8 classes!
-* changes in hostile.txt: vampire and swordsman set to 0 for each other to make count zero on EI not fight with guards
 * Currently custom Rev4 skill barrels and other enhancing events provide effect only once, to the party you are currently having, so you can't dismiss somebody, hire someone else and use the boost again. I may change it at a future date.
 * This mod incorporates some optional fixes from GrayFace's patch, namely fixes Bracada teleporters so instead of two teleporting to temple one teleports to shops. Also dock teleporter is fixed to teleport on the ground so you don't take fall damage upon moving forward.
 * Stat breakpoint rewards are increased in this mod, though not massively. Expect to have several more reward points in the midgame and after.
+* There is one new quest for attaining grandmastery in dark magic. You can also become a lich. If you would like for additional quests to not be present, you can edit Data/Tables/ModSettings.txt with TxtEdit (https://grayface.github.io/mm/#Txt-Edit) and change line Rev4ForMergeActivateExtraQuests to for example 0.
+
+== Notes for myself ==
+* When changing maps, add 51 to each NPCGroup
+* changes in hostile.txt: vampire and swordsman set to 0 for each other to make count zero on EI not fight with guards
 
 == Current bugs ==
 If you encounter a bug not on this list, please send me the savegame and Merge version you're using, along with a clear description of the bug and possibly steps to reproduce (unless they're obvious).
-* <major> When talking with NPCs, sometimes there appears only 1 topic added through events when there should multiple. Solution: exit NPC screen and talk to NPC again. This is most pronounced in class changing feature, where BDJ will show only 1 option unless talked to again. Also happens with modernized Harmondale Teleportal Hub.
-* <medium> <del>Preplaced monsters (single monsters placed on map, as opposed to spawns which spawn groups of enemies) can have their stats modified. What concerns this bug is that these no longer work, instead being the monster default. So for example Lord Godwinson is normal plate fighter instead of terminator, and BDJ is a little wimpy wizard (visible from the start, no need to summon him).</del> Partially fixed now.
-* <very minor> Phasing cauldron and phasing brazier of succor don't phase
-* <minor> SBG's blessed items show red "no icon found" circle when equipped
+* (major) When talking with NPCs, sometimes there appears only 1 topic added through events when there should multiple. Solution: exit NPC screen and talk to NPC again. This is most pronounced in class changing feature, where BDJ will show only 1 option unless talked to again. Also happens with modernized Harmondale Teleportal Hub.
+* (medium) <del>Preplaced monsters (single monsters placed on map, as opposed to spawns which spawn groups of enemies) can have their stats modified. What concerns this bug is that these no longer work, instead being the monster default. So for example Lord Godwinson is normal plate fighter instead of terminator, and BDJ is a little wimpy wizard (visible from the start, no need to summon him).</del> Partially fixed now.
+* (very minor) Phasing cauldron and phasing brazier of succor don't phase
+* (minor) SBG's blessed items show red "no icon found" circle when equipped
 
 == Areas with preplaced monsters ==
 * d08.blv
