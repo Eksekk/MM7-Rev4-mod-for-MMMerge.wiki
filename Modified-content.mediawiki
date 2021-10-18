@@ -150,12 +150,12 @@
 * <del>disarm trap expert only learnable here</del>
 
 ==== The Hidden Tomb ====
-* Rename to the Kennel
-* new monsters (manticores)
-* Quest from Queen Catherine
-* different entrance text
-* difficulty is alright (need to pull carefully), no need to boost it
-* journal of experiments in chest
+* <del>Rename to the Kennel</del>
+* <del>new monsters (manticores)</del>
+* <del>Quest from Queen Catherine</del>
+* <del>different entrance text</del>
+* <del>difficulty is alright (need to pull carefully), no need to boost it</del>
+* <del>journal of experiments in chest</del>
 * completing this quest gives award "queen's champions"
 
 === Bracada Desert ===
@@ -175,15 +175,15 @@
 * <del>map giver (NPC)</del> (note: I changed his group because he was hostile by default, idk why)
 
 ==== William Setag's Tower ====
-* renamed to The Treasury
-* spawns
-* allied npcs down
-* chests
-* different entrance text
-* need to have key to exit to the vault
+* <del>renamed to The Treasury</del>
+* <del>spawns</del>
+* <del>allied npcs down</del>
+* <del>chests</del>
+* <del>different entrance text</del>
+* <del>need to have key to exit to the vault</del>
 
 ==== The Vault ====
-* grate key, dropped by dragon at the end
+* <del>grate key, dropped by dragon at the end</del>
 
 === Avlee ===
 * <del>Watcher's Ring of Elemental Water</del>
@@ -202,20 +202,20 @@
 * <del>preserve mmmerge adventurer's inn enter event</del>
 
 ==== The Wine Cellar ====
-* vampire's cape in prison
+* <del>vampire's cape in prison</del>
 
 ==== Wromthrax's Cave ====
-* Unenterable normally, changed to BunGleau's Panoply
-* monsters
-* BunGleau's items lying around
-* named dragons, one of them drops blue dragon's key, hydras
+* <del>Unenterable normally, changed to BunGleau's Panoply</del>
+* <del>monsters</del>
+* <del>BunGleau's items lying around</del>
+* <del>named dragons, one of them drops blue dragon's key, hydras</del>
 * items are invisible when equipped
 
 ==== Mercenary Guild ====
 * <del>difficulty is ok, maybe nerf swordsman spawn a little bit</del>
 
 === Evenmorn Island ===
-* Modified behavior of druid circle
+* <del>Modified behavior of druid circle</del>
 * <del>Home portal</del>
 * <del>Chests (evenmorn key)</del>
 * <del>insta-respawn</del>
@@ -228,9 +228,9 @@
 * <del>chests (probably no temple in a bottle)</del>
 
 ==== The Strange Temple ====
-* events (FIRST:) (pedestal should transport here, after function as normal, then talk with hole in the wall near sword, push levers, get teleported to sword and monsters hostile), need to have book of unmakings in order to leave, get transported to school of sorcery
-(SECOND:) Enemies in the Pit friendly after reading "erathia has been betrayed", small house unenterable, need to receive the blessings, small house enterable, after entering house maximus speaks, liches fighting with the devils, strange torch teleports to the strange temple, many enemies after teleporting, after learn blaster & dark magic
-* items (blasters & artifacts & book of unmakings in the sword area & sun/moon cloaks)
+* <del>events (FIRST:) (pedestal should transport here, after function as normal, then talk with hole in the wall near sword, push levers, get teleported to sword and monsters hostile), need to have book of unmakings in order to leave, get transported to school of sorcery
+(SECOND:) Enemies in the Pit friendly after reading "erathia has been betrayed", small house unenterable, need to receive the blessings, small house enterable, after entering house maximus speaks, liches fighting with the devils, strange torch teleports to the strange temple, many enemies after teleporting, after learn blaster & dark magic</del>
+* <del>items (blasters & artifacts & book of unmakings in the sword area & sun/moon cloaks)</del>
 * <del>monsters (preplaced, maybe spawns)</del>
 * <del>quests (archmage promotion & main)</del>
 * <del>book of unmakings can be learned - maybe fix this (with evt.UseItemEffects, return 0 function)</del>
@@ -240,7 +240,7 @@
 * Possibly chests
 
 === The Small House ===
-* chests
+* <del>chests</del>
 
 == Quests ==
 * modified main questline
