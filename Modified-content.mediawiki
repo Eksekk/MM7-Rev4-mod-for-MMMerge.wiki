@@ -277,8 +277,8 @@ Files marked with (?) I'm not sure if they will be different, if they will, I wi
 * <del>npctext.txt</del>
 * <del>npctopic.txt</del>
 * <del>placemon.txt</del>
-* potion.txt (?)
-* potnotes.txt (?)
+* <del>potion.txt (?)</del> - not changed
+* <del>potnotes.txt (?)</del> - not changed
 * <del>rnditems.txt (?)</del> - not changed
 * <del>scroll.txt</del>
 * <del>skilldes.txt</del>
@@ -288,27 +288,27 @@ Files marked with (?) I'm not sure if they will be different, if they will, I wi
 * <del>trans.txt</del>
 
 == Other ==
-* new item icons (possible some conflicts with paperdolls, or for example caravaneer's crossbow which was taken from MM8 will be duplicated)
+* <del>new item icons (possible some conflicts with paperdolls, or for example caravaneer's crossbow which was taken from MM8 will be duplicated)</del>
 * <del>expert disarm trap learnable only in Erathian Sewers</del>
-* town portal not working until completing archmage promotion
+* <del>town portal not working until completing archmage promotion</del>
 * <del>barrels give +5 to stat instead of +2</del>
 * <del>MM6/MM8 weapons should have buffed damage as well</del>
 * <del>no fire expert</del>
-* make grognard's cutlass unsellable so player doesn't fuck themselves up
+* <del>make grognard's cutlass unsellable so player doesn't fuck themselves up</del>
 * <del>horseshoes are shown as wasp stingers on the map, and poppy pods from mm7 as those from mm8 - PROCESS ADDITIONAL REV4 ITEM SpriteIndex</del>
 * <del>blayze's quest change to work with 5 players</del>
 * <del>fix classes promoting (different class consts in merge)</del>
 * allow to promote players even after finishing promotion quests (if player hires new characters)
 * <del>cauldrons grant more resistances</del>
 * pedestals cast spells at 5 GM (not specific to rev4)
-* quests/events which operate on party members should work on all 5
+* <del>quests/events which operate on party members should work on all 5</del> - considered fixed unless proven otherwise
 
 == Changes to consider ==
-* buff magic, as weapons got buffed - https://discord.com/channels/296507109997019137/795807513924075540/885652476668313671 - way to change damage of only player spells
+* <del>buff magic, as weapons got buffed</del> - https://discord.com/channels/296507109997019137/795807513924075540/885652476668313671 - way to change damage of only player spells
 * add option to turn off meditation mana regen
-* make whole game harder, especially money-wise
-* heavily increase mapstats spawns in other continents
-* Give normal respawn rate to Evenmorn Island, insta-respawn is very annoying and abuse-prone
+* <del>make whole game harder, especially money-wise</del>
+* <del>heavily increase mapstats spawns in other continents</del>
+* <del>Give normal respawn rate to Evenmorn Island, insta-respawn is very annoying and abuse-prone</del>
 * change dual class system to work with MM6/MM8 classes
 * master level magic guilds to sell all spells
 * restore trumpet quest
@@ -321,28 +321,31 @@ Files marked with (?) I'm not sure if they will be different, if they will, I wi
 * skill barrels and wonka quest other sparkles
 * maybe preserve warlock promotion quest?
 * <del>restore original behavior of genie lamps</del>
-* increase spiders body radius in dmonlist.bin - they are unhittable with spells currently
+* <del>increase spiders body radius in dmonlist.bin - they are unhittable with spells currently</del>
 * change potions/potion bottles look into mm7 ones
-* add possibility to become dark GM
+* <del>add possibility to become dark GM</del>
 
 == Notes for others ==
-* Disarm trap expert only learnable in Erathian Sewers only applies to Antagarich RN, but I might change it in the future (it's easy to do), the same situation is with fire expert and master elemental magics (on Antagarich most require completing quest first, on other continents they don't)
-* Currently class changing feature supports only MM7 classes - if you use MM8 ones or you are not fully promoted, BDJ will say you do not qualify and further class changings will not occur and you won't be able to advance the quest. Don't use MM8 classes!
+* Disarm trap expert only learnable in Erathian Sewers only applies to Antagarich RN, but I might change it in the future (it's easy to do), the same situation is with fire expert and master elemental magics (on Antagarich most require completing quest first, on other continents they don't).
+* Currently class changing feature supports only MM7 classes - if you use MM8 ones or you are not fully promoted, BDJ will say you do not qualify and further class changings will not occur and you won't be able to advance the quest. Don't use MM8 classes and make sure you are promoted fully!
 * Currently custom Rev4 skill barrels and other enhancing events provide effect only once, to the party you are currently having, so you can't dismiss somebody, hire someone else and use the boost again. I may change it at a future date.
 * This mod incorporates some optional fixes from GrayFace's patch, namely fixes Bracada teleporters so instead of two teleporting to temple one teleports to shops. Also dock teleporter is fixed to teleport on the ground so you don't take fall damage upon moving forward.
 * Stat breakpoint rewards are increased in this mod, though not massively. Expect to have several more reward points in the midgame and after.
-* There is one new quest for attaining grandmastery in dark magic. You can also become a lich. If you would like for additional quests to not be present, you can edit Data/Tables/ModSettings.txt with TxtEdit (https://grayface.github.io/mm/#Txt-Edit) and change line Rev4ForMergeActivateExtraQuests to for example 0.
+* There are two new quests: one for attaining grandmastery in dark magic and possibility to become a lich, given by NPC in the Pit in the later stages of the game (tip: it's given when you save something great). I won't spoil another, I will only say it is given by NPC in Tularean Forest. If you would like for additional quests to not be present, you can edit Data\Tables\ModSettings.txt with TxtEdit (https://grayface.github.io/mm/#Txt-Edit) and change line Rev4ForMergeActivateExtraQuests to for example 0.
+* Since Rev4 uses some item graphics&descriptions from MM8/MM6, when using it in Merge some items would be duplicated. I opted for restoring original MM7 look&description in such cases.
+* Genie lamps have default behavior from MM7 in this mod. If you prefer Merge behavior, change line "UseOriginalGenieLamps" in Data\Tables\ModSettings.txt to something other than 1.
 
 == Notes for myself ==
 * When changing maps, add 51 to each NPCGroup
 * changes in hostile.txt: vampire and swordsman set to 0 for each other to make count zero on EI not fight with guards
+* when adding mm7 promos with Quest{} change class promotion questbits
 
 == Current bugs ==
 If you encounter a bug not on this list, please send me the savegame and Merge version you're using, along with a clear description of the bug and possibly steps to reproduce (unless they're obvious).
 * (major) When talking with NPCs, sometimes there appears only 1 topic added through events when there should multiple. Solution: exit NPC screen and talk to NPC again. This is most pronounced in class changing feature, where BDJ will show only 1 option unless talked to again. Also happens with modernized Harmondale Teleportal Hub.
 * (medium) <del>Preplaced monsters (single monsters placed on map, as opposed to spawns which spawn groups of enemies) can have their stats modified. What concerns this bug is that these no longer work, instead being the monster default. So for example Lord Godwinson is normal plate fighter instead of terminator, and BDJ is a little wimpy wizard (visible from the start, no need to summon him).</del> Partially fixed now.
-* (very minor) Phasing cauldron and phasing brazier of succor don't phase
-* (minor) SBG's blessed items show red "no icon found" circle when equipped
+* (very minor) Phasing cauldron and phasing brazier of succor don't phase.
+* (minor) SBG's blessed items show red "no icon found" circle when equipped.
 
 == Areas with preplaced monsters ==
 * d08.blv
@@ -354,9 +357,11 @@ If you encounter a bug not on this list, please send me the savegame and Merge v
 * out01 (Sally & Ailyssa the Bard)
 
 == Credits ==
-* cthscr (helping me in various issues)
-* GrayFace (helping me in various issues)
+* '''cthscr''' (helping me in various issues)
 * CognitiveDesign (helping me in various issues)
+* GrayFace (helping me in various issues)
+
+Big thank you to everyone on this list, without you this mod couldn't be created!
 
 == Workflow ==
 # Play through original MM7 Rev4 mod fully, making frequent saves in new slots and making notes of changes from vanilla
