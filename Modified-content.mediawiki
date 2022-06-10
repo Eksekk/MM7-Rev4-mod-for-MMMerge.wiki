@@ -327,13 +327,29 @@ Files marked with (?) I'm not sure if they will be different, if they will, I wi
 
 == Notes for others ==
 * Disarm trap expert only learnable in Erathian Sewers only applies to Antagarich RN, but I might change it in the future (it's easy to do), the same situation is with fire expert and master elemental magics (on Antagarich most require completing quest first, on other continents they don't).
-* Currently class changing feature supports only MM7 classes - if you use MM8 ones or you are not fully promoted, BDJ will say you do not qualify and further class changings will not occur and you won't be able to advance the quest. Don't use MM8 classes and make sure you are promoted fully!
+* Currently class changing feature supports only MM7 classes - if you use MM8/most of MM6 ones or you are not fully promoted, BDJ will say you do not qualify and further class changings will not occur and you won't be able to advance the quest. Don't use MM8 classes and make sure you are promoted fully! This will most probably get fixed before release.
 * Currently custom Rev4 skill barrels and other enhancing events provide effect only once, to the party you are currently having, so you can't dismiss somebody, hire someone else and use the boost again. I may change it at a future date.
 * This mod incorporates some optional fixes from GrayFace's patch, namely fixes Bracada teleporters so instead of two teleporting to temple one teleports to shops. Also dock teleporter is fixed to teleport on the ground so you don't take fall damage upon moving forward.
-* Stat breakpoint rewards are increased in this mod, though not massively. Expect to have several more reward points in the midgame and after.
+* Stat breakpoint rewards are increased in this mod, though not massively. Expect to have several more reward points in the midgame and after. Change Rev4ForMergeChangeStatisticBreakpoints to anything other than 1 to disable it.
 * There are two new quests: one for attaining grandmastery in dark magic and possibility to become a lich, given by NPC in the Pit in the later stages of the game (tip: it's given when you save something great). I won't spoil another, I will only say it is given by NPC in Tularean Forest. If you would like for additional quests to not be present, you can edit Data\Tables\ModSettings.txt with TxtEdit (https://grayface.github.io/mm/#Txt-Edit) and change line Rev4ForMergeActivateExtraQuests to for example 0.
 * Since Rev4 uses some item graphics&descriptions from MM8/MM6, when using it in Merge some items would be duplicated. I opted for restoring original MM7 look&description in such cases.
 * Genie lamps have default behavior from MM7 in this mod. If you prefer Merge behavior, change line "UseOriginalGenieLamps" in Data\Tables\ModSettings.txt to something other than 1.
+* Some dungeons are duplicated (Tularean Caves, Clanker's Lab, Wromthrax's Cave, Dragon Caves in Eofol). That is, the dungeon is used normally as in Rev4, and clicking on the door/entrance of these dungeons (which usually gives message like "it's blocked") will move you into vanilla Merge version of dungeon. If you want to disable this, change line "Rev4ForMergeDuplicateModdedDungeons" in Data\Tables\ModSettings.txt to something other than 1.
+* Mod features difficulty levels! Currently there are 3 - easy, medium and hard. Set difficulty before starting game or at any point with game turned off by changing line "Rev4ForMergeDifficulty" in Data\Tables\ModSettings.txt to 1 for easy, 2 for medium, or 3 for hard. (Note: due to extra map spawns depending on difficulty and getting performed at first map visit, it's best to decide one difficulty and maybe reduce it if you're having problems rather than constantly switch back and forth. Though, if you want to do this there's nothing and noone stopping you.) Most difficulty elements can be overridden and disabled by ModSettings.txt, so you can fine-tune your experience. Easy will be like vanilla (only with slightly increased mapstats spawns due to five players and other changes making game easier). Medium introduces:
+** less powerful free skill boosts. Change Rev4ForMergeNerfSkillBoosts option in ModSettings.txt to anything other than 1 to disable this.
+** removing some of endgame items just lying on the ground or being in chest on starting maps. Change Rev4ForMergeRemoveFreeEndgameItems option in ModSettings.txt to anything other than 1 to disable this.
+** meditation SP regen is nerfed from mastery + floor(skill / 10) to mastery - 2 + floor(skill / 10) (mastery starts with Novice on 1, and then increases by 1), and only if you actually have at least master meditation. Change Rev4ForMergeNerfMeditationSPRegen option in ModSettings.txt to anything other than 1 to disable this.
+** all damage to monsters decreased by 15% (set Rev4ForMergeNerfDamage option in Data\Tables\ModSettings.txt to anything other than 1 to disable it).
+** Most maps have extra monster spawns, usually guarding most of currently free to explore locations. Change Rev4ForMergeExtraMonsterSpawns option in ModSettings.txt to anything other than 1 to disable this.
+* Hard introduces:
+** even less powerful free skill boosts. Change Rev4ForMergeNerfSkillBoosts option in ModSettings.txt to anything other than 1 to disable this.
+** removing most of endgame items just lying on the ground or being in chest on starting maps. Change Rev4ForMergeRemoveFreeEndgameItems option in ModSettings.txt to anything other than 1 to disable this
+** meditation SP regen is completely removed. Change Rev4ForMergeNerfMeditationSPRegen option in ModSettings.txt to anything other than 1 to disable this.
+** all damage to monsters decreased by 30% (set Rev4ForMergeNerfDamage option to anything other than 1 to disable it).
+** extra monster spawns create more monsters than on Normal. Change Rev4ForMergeExtraMonsterSpawns option in ModSettings.txt to anything other than 1 to disable them.
+* Harmondale Teleportal Hub is made modern and less cumbersome to use. Now it might be faster to actually use the hub than stables, because it doesn't anymore require key juggling to get to desired location - you can select it directly.
+* Free skill boosts/quests now refund skill points you've invested in the skill which could have been given for free. No more problems due to forgetting to not invest in a skill right now! If you want to turn it off, there's option Rev4ForMergeRefundSkillpoints in Data\Tables\ModSettings.txt, set it to anything other than 1.
+* Gold gains from corpses are multiplied by two (in each difficulty), because I felt current amount was not enough. Set Rev4ForMergeBoostCorpseGold to anything other than 1 to disable. 
 
 == Notes for myself ==
 * When changing maps, add 51 to each NPCGroup
@@ -342,10 +358,10 @@ Files marked with (?) I'm not sure if they will be different, if they will, I wi
 
 == Current bugs ==
 If you encounter a bug not on this list, please send me the savegame and Merge version you're using, along with a clear description of the bug and possibly steps to reproduce (unless they're obvious).
-* (major) When talking with NPCs, sometimes there appears only 1 topic added through events when there should multiple. Solution: exit NPC screen and talk to NPC again. This is most pronounced in class changing feature, where BDJ will show only 1 option unless talked to again. Also happens with modernized Harmondale Teleportal Hub.
 * (medium) <del>Preplaced monsters (single monsters placed on map, as opposed to spawns which spawn groups of enemies) can have their stats modified. What concerns this bug is that these no longer work, instead being the monster default. So for example Lord Godwinson is normal plate fighter instead of terminator, and BDJ is a little wimpy wizard (visible from the start, no need to summon him).</del> Partially fixed now.
 * (very minor) Phasing cauldron and phasing brazier of succor don't phase.
 * (minor) SBG's blessed items show red "no icon found" circle when equipped.
+* (medium) some MM6 items show red "no icon found" circle when equipped.
 
 == Areas with preplaced monsters ==
 * d08.blv
@@ -359,7 +375,9 @@ If you encounter a bug not on this list, please send me the savegame and Merge v
 == Credits ==
 * '''cthscr''' (helping me in various issues)
 * CognitiveDesign (helping me in various issues)
-* GrayFace (helping me in various issues)
+* GrayFace (helping me in various issues). This mod also makes heavy use of various tools for MM6-8 modding made by Grayface (especially scripting).
+* kromz (playtesting and bug hunting)
+* some ideas inspired by Elemental Mod for MM7, MM7 Reimagined and MM7 Refilled for the Merge
 
 Big thank you to everyone on this list, without you this mod couldn't be created!
 
@@ -369,3 +387,28 @@ Big thank you to everyone on this list, without you this mod couldn't be created
 # put in updated scripts (lua files), changing map names and possibly some more things
 # update maps by guidelines posted above
 # Play through the mod, making frequent saves as well and fixing all spotted bugs/deviations from Rev4 mod
+
+== Notes from playthrough ==
+* <del>two saints of selinas scrolls in erathia (the right one is 3)</del> - no, it's done by item duplication bug
+* <del>lord markham's manor has no entrance text</del>
+* <del>chest in castle harmondale with _potion/reagent</del>
+* <del>fix mortie ottin npc text about teleportal hub - no longer need to have keys in 1st character inventory</del>
+* <del>bugged teleportal hub - check save</del>
+* <del>more placeholder rows in NPCText.txt</del>
+
+* npc on EI ship has topic "the watchers"
+* wren wilder breaks interface
+* steel helm and elven cloak from mm6 has missing icon
+* greckaw quest doesn't give potions
+* also, some npc are misplaced or dialoge names are, since i don't remmber much about rev4, i dont know if its intentional
+** the cleanup of castle haromdale is called "false prisener"
+* swordsman still fights with count zero
+* contestant's shield is sellable
+* bdj's quest won't work if character gets promoted to lich, also if it did work, lich portrait will be retained
+* maybe place one more carnage bow somewhere? (party size 4 -> 5)
+* town portal not working after archmage quest
+* talking with angels in celeste crashes game
+* angel doesn't accept sbg's gauntlets (can't end quest)
+
+== Updating ==
+* WinMerge all the files
