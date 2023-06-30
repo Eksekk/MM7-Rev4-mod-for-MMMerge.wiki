@@ -343,15 +343,6 @@ If you encounter a bug not on this list, please send me the savegame and Merge v
 * d29.blv (messenger)
 * out01 (Sally & Ailyssa the Bard)
 
-== Credits ==
-* '''cthscr''' (helping me in various issues)
-* CognitiveDesign (helping me in various issues)
-* GrayFace (helping me in various issues). This mod also makes heavy use of various tools for MM6-8 modding made by Grayface (especially scripting).
-* kromz (playtesting and bug hunting)
-* some ideas inspired by Elemental Mod for MM7, MM7 Reimagined and MM7 Refilled for the Merge
-
-Big thank you to everyone on this list, without you this mod couldn't be created!
-
 == Workflow ==
 # Play through original MM7 Rev4 mod fully, making frequent saves in new slots and making notes of changes from vanilla
 # update all files except maps and scripts
